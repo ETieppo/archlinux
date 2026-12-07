@@ -1,0 +1,114 @@
+
+[buildPlans.IosevkaCustom]
+family = "Iosevka Custom"
+spacing = "normal"
+serifs = "sans"
+noCvSs = true
+exportGlyphNames = true
+
+[buildPlans.IosevkaCustom.variants.design]
+one = "base-top-cut"
+two = "straight-neck-serifless"
+three = "flat-top-serifed"
+four = "open-non-crossing-serifless"
+five = "upright-flat-serifless"
+seven = "bend-serifed"
+zero = "reverse-slashed-cutout"
+capital-b = "standard-unilateral-serifed"
+capital-d = "standard-unilateral-serifed"
+capital-e = "top-left-serifed"
+capital-f = "top-left-serifed"
+capital-h = "top-left-bottom-right-serifed"
+capital-j = "descending-flat-hook-serifed"
+capital-k = "straight-bottom-right-serifed"
+capital-l = "motion-serifed"
+capital-n = "asymmetric-motion-serifed"
+capital-q = "detached-bend-tailed"
+capital-r = "straight-top-left-and-bottom-right-serifed"
+capital-u = "toothed-motion-serifed"
+capital-v = "straight-motion-serifed"
+capital-w = "straight-vertical-sides-serifless"
+capital-x = "straight-bilateral-motion-serifed"
+capital-y = "straight-motion-serifed"
+capital-z = "cursive"
+a = "double-storey-serifed"
+e = "rounded"
+f = "flat-hook-tailed"
+g = "double-storey-open"
+h = "tailed-motion-serifed"
+j = "flat-hook-serifed"
+k = "symmetric-connected-top-left-and-bottom-right-serifed"
+l = "serifed-semi-tailed"
+m = "tailed-top-left-serifed"
+n = "tailed-motion-serifed"
+r = "compact-serifless"
+t = "hookless-asymmetric-short-neck"
+u = "toothed-bottom-right-serifed"
+v = "straight-motion-serifed"
+w = "straight-vertical-sides-serifless"
+x = "semi-chancery-curly-serifed"
+y = "straight-turn-serifless"
+z = "straight-bottom-serifed-with-horizontal-crossbar"
+capital-eszet = "corner-serifless"
+eszet = "traditional-flat-hook-diagonal-tailed-serifless"
+lower-gamma = "curly-serifed"
+lower-delta = "flat-top"
+lower-eta = "motion-serifed"
+lower-kappa = "curly-serifed"
+lower-lambda = "tailed-turn"
+lower-mu = "flat-bottom-serifless"
+lower-nu = "straight-serifed"
+lower-xi = "flat-top-straight-tail"
+lower-pi = "tailless"
+lower-phi = "straight"
+lower-psi = "flat-top-serifed"
+partial-derivative = "closed-contour"
+cyrl-a = "double-storey-hook-inward-serifed-serifed"
+cyrl-capital-zhe = "symmetric-touching"
+cyrl-ze = "bilateral-serifed"
+cyrl-capital-ka = "straight-top-right-serifed"
+cyrl-em = "hanging-motion-serifed"
+cyrl-capital-en = "top-left-bottom-right-serifed"
+cyrl-en = "top-left-bottom-right-serifed"
+cyrl-capital-er = "open-motion-serifed"
+cyrl-u = "straight-motion-serifed"
+cyrl-ef = "split-serifless"
+cyrl-e = "bilateral-serifed"
+cyrl-capital-ya = "straight-motion-serifed"
+tittle = "square"
+diacritic-dot = "square"
+punctuation-dot = "square"
+braille-dot = "square"
+asterisk = "hex-mid"
+caret = "low"
+paren = "flat-arc"
+brace = "curly-flat-boundary"
+number-sign = "upright-open"
+ampersand = "upper-open"
+percent = "dots"
+lig-ltgteq = "slanted"
+lig-neq = "vertical"
+lig-equal-chain = "without-notch"
+lig-hyphen-chain = "without-notch"
+
+[buildPlans.IosevkaCustom.weights.Regular]
+shape = 400
+menu = 400
+css = 400
+
+[buildPlans.IosevkaCustom.weights.Bold]
+shape = 700
+menu = 700
+css = 700
+
+[buildPlans.IosevkaCustom.slopes.Upright]
+angle = 0
+shape = "upright"
+menu = "upright"
+css = "normal"
+
+[buildPlans.IosevkaCustom.slopes.Italic]
+angle = 9.4
+shape = "italic"
+menu = "italic"
+css = "italic"
